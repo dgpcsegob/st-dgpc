@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/st-dgpc/static/css/main.98370b07.css",
+    "main.js": "/st-dgpc/static/js/main.e7ea7a1a.js",
+    "static/js/453.7d88c0c0.chunk.js": "/st-dgpc/static/js/453.7d88c0c0.chunk.js",
+    "index.html": "/st-dgpc/index.html",
+    "main.98370b07.css.map": "/st-dgpc/static/css/main.98370b07.css.map",
+    "main.e7ea7a1a.js.map": "/st-dgpc/static/js/main.e7ea7a1a.js.map",
+    "453.7d88c0c0.chunk.js.map": "/st-dgpc/static/js/453.7d88c0c0.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.98370b07.css",
+    "static/js/main.e7ea7a1a.js"
+  ]
+}
